@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup – Prelim Exam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1 id="formTitle">Signup</h1>
+    <form id="signupForm">
+      <label for="username">Username</label>
+      <input type="text" id="username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+
+      <button type="submit" id="submitBtn">Sign Up</button>
+    </form>
+
+    <form id="ageForm" style="display:none;">
+      <label for="age">Age</label>
+      <input type="number" id="age" min="1" max="150" required>
+
+      <button type="submit" id="submitAgeBtn">Add Age</button>
+    </form>
+
+    <form id="loginForm" style="display:none;">
+      <label for="loginUsername">Username</label>
+      <input type="text" id="loginUsername" required>
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" required>
+
+      <button type="submit" id="loginBtn">Log In</button>
+    </form>
+
+    <form id="authKeyForm" style="display:none;">
+      <label for="authKey">Auth Key</label>
+      <input type="text" id="authKey" required>
+
+      <button type="submit" id="authKeyBtn">Submit Auth Key</button>
+    </form>
+
+    <form id="editUsernameForm" style="display:none;">
+    <label for="newUsername">New Username</label>
+    <input type="text" id="newUsername" required>
+
+    <button type="submit" id="editUsernameBtn">Update Username</button>
+    </form>
+
+    <button id="addPetBtn" style="display:none;">Add Pet</button>
+
+    <form id="petForm" style="display:none;">
+    <label for="ownerId">Owner ID</label>
+    <input type="text" id="ownerId" required>
+
+    <label for="petName">Pet Name</label>
+    <input type="text" id="petName" required>
+
+    <label for="petType">Pet Type</label>
+    <input type="text" id="petType" required>
+
+    <button type="submit" id="petBtn">Save Pet</button>
+    </form>
+
+    <button id="viewPetBtn" style="display:none;">View Pet</button>
+
+    <pre id="petDetails" style="display:none;"></pre>
+
+    <button id="viewAllPetsBtn" style="display:none;">View All Pets</button>
+
+    <div id="response" class="response" style="display:none;"></div>
+
+    <form id="roleForm" style="display:none;">
+      <label for="newRole">Choose Role</label>
+      <select id="newRole" required>
+        <option value="student">student</option>
+        <option value="vet">vet</option>
+        <option value="admin">admin</option>
+        <option value="faculty">faculty</option>
+        <option value="backend">backend</option>
+      </select>
+      <button type="submit" id="roleBtn">Update Role</button>
+    </form>
+
+    <div id="paginationControls" style="display:none; margin-top:10px;">
+      <button id="prevPageBtn">Previous</button>
+      <button id="nextPageBtn">Next</button>
+    </div>
+
+    <div id="dynamicButtons"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
